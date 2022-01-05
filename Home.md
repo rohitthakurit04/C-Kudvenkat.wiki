@@ -67,6 +67,87 @@ using System;
 
         }
     }
+---Ternary operator
+using System;
+
+ 
+    class Program
+    {
+        static void Main()
+        {
+        int num = 10;
+        bool isnum10;
+        //ternary operator
+
+        isnum10 = num == 10 ? true : false;
+
+        if(isnum10)
+        {
+            Console.WriteLine("Hi you won 10 points");
+        }
+       }
+    }
+#video 6 nullable types
+using System;
+
+ 
+    class Program
+    {
+        static void Main()
+        {
+        //nullable types
+        
+         bool? AreYouMajor =  null;
+
+        if(AreYouMajor == true)
+        {
+            Console.WriteLine("User is major");
+        }
+        else if (AreYouMajor ==  false)
+        {
+            Console.WriteLine("User is minor");
+        }
+        else 
+        {
+            Console.WriteLine("User is not selected any option");
+        }
+
+      }
+    }
+-------------------null coalescing operator ??
+int availabletickets ;
+int? ticketsonSale = null;
+availabletickets = ticketsonSale ?? 0;
+Console.Writeline(availabletickets);
+
+#video 7 DataTypes Conversion in C#
+Parse() and TryParse in C#
+using System;
+
+ 
+    class Program
+    {
+        static void Main()
+        {
+        //nullable types
+
+        string value = "1234xya";
+        int res = 0;
+
+        bool  isconvert = int.TryParse(value,out res);
+        int num = int.Parse(value);
+
+        Console.WriteLine(isconvert);
+        Console.WriteLine(num);
+
+
+    }
+}
+
+
+
+
+
 
 
 
