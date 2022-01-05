@@ -48,6 +48,26 @@ using System;
         }
     }
 
+#video 5
+Operators in C# by kudvenkat
+using System;
+
+ 
+    class Program
+    {
+        static void Main()
+        {
+        //initialize
+        int number = 10;
+        //comparison
+        if(number == 10)
+        {
+            Console.WriteLine("hello you won 10 points");
+        }
+
+        }
+    }
+
 
 
 
