@@ -144,6 +144,43 @@ using System;
     }
 }
 
+Namespaces in C#
+using System;
+using ProjectA;
+
+ 
+class program
+{
+     
+    static void Main()
+    {
+       classA.Print();
+
+    }
+}
+
+
+     namespace ProjectA
+    {
+    public class classA
+    {
+        public static void Print()
+
+        {
+            Console.WriteLine("Team A Print Method");
+        }
+     }
+   }
+
+
+
+
+
+
+    
+  
+
+
 
 
 
